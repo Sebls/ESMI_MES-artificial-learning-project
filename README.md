@@ -26,13 +26,33 @@ The project is implemented in Python using PyTorch and scikit-learn.
 5.  **Hybrid Image Generation**:
     - Generates new "hybrid" images by linearly interpolating between the centroids of two different classes (e.g., T-shirt to Sneaker).
 
-## Prerequisites
+## Installation
 
-Ensure you have Python installed along with the following libraries:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Sebls/ESMI_MES-artificial-learning-project.git
+   cd ESMI_MES-artificial-learning-project
+   ```
 
-```bash
-pip install torch torchvision matplotlib numpy scikit-learn
-```
+2. Create a virtual environment:
+   ```bash
+   python -m venv venv
+   ```
+
+3. Activate the virtual environment:
+   - On Windows:
+     ```bash
+     venv\Scripts\activate
+     ```
+   - On macOS/Linux:
+     ```bash
+     source venv/bin/activate
+     ```
+
+4. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 ## Usage
 
